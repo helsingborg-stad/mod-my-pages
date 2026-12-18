@@ -1,0 +1,2 @@
+(()=>{"use strict";let{modMyPages:{restUrl:e}}=window;window.gdiHost={getAccessToken:()=>fetch(`${e}mod-my-pages/v1/access-token`,{method:"POST"}).then(e=>e.json()).then(({token:e,expires:o,decoded:d})=>({token:e??"",expires:o??0,decoded:d??{}}))}})();
+//# sourceMappingURL=gdi-host.f0d21f7cd17337c7ea1c.js.map
